@@ -1,5 +1,5 @@
 [package]
-name = "tokio-rustls"
+name = "reality-tokio-rustls"
 version = "0.26.4"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/rustls/tokio-rustls"
@@ -13,7 +13,8 @@ rust-version = "1.71"
 exclude = ["/.github", "/examples", "/scripts", "/tests/"]
 
 [dependencies]
-rustls = { version = "0.23.27", default-features = false, features = ["std"] }
+rustls = { git = "https://github.com/pmdev92/reality-rustls.git",rev = "727aef85692df6db2f5f9e46f24c01ad74cf84e3", default-features = false, features = ["std"] }
+#rustls = { version = "0.23.27", default-features = false, features = ["std"] }
 tokio = "1.0"
 
 [features]
