@@ -13,7 +13,7 @@ rust-version = "1.71"
 exclude = ["/.github", "/examples", "/scripts", "/tests/"]
 
 [dependencies]
-rustls = { git = "https://github.com/pmdev92/reality-rustls.git",rev = "727aef85692df6db2f5f9e46f24c01ad74cf84e3", default-features = false, features = ["std"] }
+rustls = { git = "https://github.com/pmdev92/reality-rustls.git", rev = "edb9c3f10749287df103c8090092534629c1796b", default-features = false, features = ["std"] }
 #rustls = { version = "0.23.27", default-features = false, features = ["std"] }
 tokio = "1.0"
 
